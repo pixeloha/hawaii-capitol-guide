@@ -1,5 +1,7 @@
 # Hawaiʻi Capitol Guide
 
+![Illustration of the Hawaiʻi State Capitol with a legislative process diagram](assets/capitol-project.png)
+
 An evidence-first, versioned corpus of Hawaiʻi State legislative procedure.
 
 Hawaiʻi Capitol Guide preserves official procedural sources in machine-readable form, defines a controlled legislative vocabulary, and publishes an exploratory knowledge graph. It supports research and product development for WeTrack and WeHawaii.
