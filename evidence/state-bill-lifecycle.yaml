@@ -1,0 +1,75 @@
+schema_version: 1
+scope: hawaii_state_bill_lifecycle
+claims:
+  - id: bill_number_and_origin
+    statement: A bill receives its HB or SB number when submitted to the Chief Clerk in its originating chamber.
+    evidence:
+      - source_id: par_bills_journey
+        locator: B
+    confidence: extracted
+  - id: referrals_follow_first_reading
+    statement: After First Reading, leadership refers a bill to one or more committees with jurisdiction.
+    evidence:
+      - source_id: par_bills_journey
+        locator: D
+      - source_id: par_committees_hearings
+        locator: Public Hearing Process
+    confidence: extracted
+  - id: referral_not_outcome
+    statement: A referral is an assignment to a committee and does not establish a hearing, committee report, passage, or outcome.
+    evidence:
+      - source_id: par_committees_hearings
+        locator: Public Hearing Process
+    confidence: extracted
+  - id: hearing_notice_not_outcome
+    statement: A hearing notice supports that a hearing was scheduled; it does not by itself establish that the hearing occurred or that the committee acted.
+    evidence:
+      - source_id: par_committees_hearings
+        locator: Public Hearing Process
+    confidence: extracted
+  - id: committee_report_records_action
+    statement: A committee report and any amended draft are filed after committee passage and record the committee's recommendations and amendments.
+    evidence:
+      - source_id: par_committees_hearings
+        locator: Testimony and Decision Making
+    confidence: extracted
+  - id: three_readings_per_chamber
+    statement: A bill must pass three floor readings in each chamber to clear that chamber.
+    evidence:
+      - source_id: par_bills_journey
+        locator: A and H
+    confidence: extracted
+  - id: crossover_requires_chamber_path
+    statement: First and second crossover are item-specific movements after a bill completes the applicable chamber path, not consequences of a calendar date alone.
+    evidence:
+      - source_id: par_bills_journey
+        locator: H and I
+    confidence: extracted
+  - id: deadline_calendar_context_only
+    statement: Annual deadline calendars publish dates and conditions but do not prove an individual bill's progression, viability, or outcome.
+    evidence:
+      - source_id: par_bills_journey
+        locator: Flowchart instruction
+      - source_id: par_deadline_explainer_2026
+        locator: published conditions
+      - source_id: par_session_calendar_2026
+        locator: deadline schedule
+    confidence: extracted
+  - id: conference_reconciles_versions
+    statement: When chambers disagree on a bill's versions, their leaders may appoint conferees to reconcile a final version before final readings.
+    evidence:
+      - source_id: par_bills_journey
+        locator: J
+    confidence: extracted
+  - id: governor_outcomes
+    statement: A bill presented to the Governor may become law through signature or applicable inaction, or be vetoed subject to the constitutional override process.
+    evidence:
+      - source_id: par_bills_journey
+        locator: K
+    confidence: extracted
+  - id: effective_date_separate
+    statement: An Act's effective date is determined from its effective-date provision and is distinct from the date it becomes law.
+    evidence:
+      - source_id: par_bills_journey
+        locator: K
+    confidence: extracted

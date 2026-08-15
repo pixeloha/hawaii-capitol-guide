@@ -1,0 +1,152 @@
+schema_version: 1
+retrieved_at: 2026-08-15
+sources:
+  - id: par_process_overview
+    title: Overview of the Legislative Process
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/overview-of-the-legislative-process/
+    local_path: raw/lrb_hawaii_gov_par_overview-of-the-legislative-process.md
+    sha256: 69c90e11030e89b25f829d557c079d0e498e2e7b710a3b713c514c639f3484c8
+    kind: web_page
+    scope: general_process
+  - id: par_bills_journey
+    title: A Bill's Journey
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/overview-of-the-legislative-process/a-bills-journey/
+    local_path: raw/lrb_hawaii_gov_par_overview-of-the-legislative-process_a-bills-journey.md
+    sha256: 65a53728071e067970cec8a477a515a73d81b9e7f8624734fb71baf7a729f9e1
+    kind: web_page
+    scope: state_bill_lifecycle
+  - id: par_bills_journey_flowchart
+    title: A Bill's Journey flowchart
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/wp-content/uploads/sites/2/2019/12/A-Bills-Journey-flow.pdf
+    local_path: raw/lrb_hawaii_gov_par_wp-content_uploads_sites_2_2019_12_A-Bills-Journey-flow_pdf.pdf
+    sha256: 7f9ecde9a5b6b285ef6f3ecc4769ceae430e111be1c961c9d7743ae3adf4fed9
+    kind: pdf
+    scope: state_bill_lifecycle
+  - id: par_committees_hearings
+    title: Committees and the Public Hearing Process
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/overview-of-the-legislative-process/committees-the-public-hearing-process/
+    local_path: raw/lrb_hawaii_gov_par_overview-of-the-legislative-process_committees-the-public-hea.md
+    sha256: 75a1455dcac20c9cc14dd7477be91c71c0816bea98cc6c129a2dd4847ea871e9
+    kind: web_page
+    scope: committees_and_hearings
+  - id: par_floor_sessions
+    title: Floor Sessions and Order of the Day
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/overview-of-the-legislative-process/floor-sessions-order-of-the-day/
+    local_path: raw/lrb_hawaii_gov_par_overview-of-the-legislative-process_floor-sessions-order-of-t.md
+    sha256: 3204b48e23c257deea7cb88b6ac10aee5729b0efb3c99837dd77f89f8ab4da31
+    kind: web_page
+    scope: floor_process
+  - id: par_deadline_explainer_2026
+    title: Which Deadlines Apply to My Bill? (2026)
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/wp-content/uploads/sites/2/2025/12/2026-Which-Deadlines-Apply-To-My-Bill.pdf
+    local_path: raw/lrb_hawaii_gov_par_wp-content_uploads_sites_2_2025_12_2026-Which-Deadlines-Apply.pdf
+    sha256: 79405027ed62c35e316de5e2eece9b61d2562f7b458520caa8010044de5a1320
+    kind: pdf
+    scope: deadline_conditions
+    session_year: 2026
+  - id: par_session_calendar_2026
+    title: "The 2026 Session Calendar: A Guide to the Deadlines"
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/wp-content/uploads/sites/2/2026/01/2026-Session-calendar-A.pdf
+    local_path: raw/lrb_hawaii_gov_par_wp-content_uploads_sites_2_2026_01_2026-Session-calendar-A_pd.pdf
+    sha256: defb481c7a4b730bf3bdacc8324fd0d65df55c9379975a8a8241015b54ec06e5
+    kind: pdf
+    scope: deadline_calendar
+    session_year: 2026
+  - id: par_advocates_guide_2026
+    title: "Advocate's Guide Part One: Overview of the Hawaiʻi State Legislature and the Legislative Process (2026)"
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/wp-content/uploads/sites/2/2026/01/Advocates-Guide-Part-1-Overview-A.pdf
+    local_path: raw/lrb_hawaii_gov_par_wp-content_uploads_sites_2_2026_01_Advocates-Guide-Part-1-Ove.pdf
+    sha256: bddfd806a223f5c15f5967f7d8294048f95c82014d4e24ed6710bb4349220fa5
+    kind: pdf
+    scope: general_process
+    session_year: 2026
+  - id: par_idea_to_introduction
+    title: "Idea to Introduction: The Birth of a Bill"
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/overview-of-the-legislative-process/idea-to-introduction-the-birth-of-a-bill/
+    local_path: raw/lrb_hawaii_gov_par_overview-of-the-legislative-process_idea-to-introduction-the-.md
+    sha256: 5862f2a778f1fe786ef805c0558213d027d3c70812a1be04b97a1f4450ac0852
+    kind: web_page
+    scope: pre_introduction
+  - id: par_how_laws_change
+    title: How Laws Are Changed in Hawaiʻi
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/overview-of-the-legislative-process/what-does-it-take-for-a-bill-to-become-a-law-in-hawaii/
+    local_path: raw/lrb_hawaii_gov_par_overview-of-the-legislative-process_what-does-it-take-for-a-b.md
+    sha256: 17e765c1c373728deeb9c61f8a308b0d6238c4678afdd20695aa359498ce3338
+    kind: web_page
+    scope: state_bill_lifecycle
+  - id: par_measure_types
+    title: Types of Measures
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/overview-of-the-legislative-process/types-of-measures-bills-resolutions-messages/
+    local_path: raw/lrb_hawaii_gov_par_overview-of-the-legislative-process_types-of-measures-bills-r.md
+    sha256: 6e169eda905e203700abaeabc3f0b47c53b68b7605d17ddda54ed35902e4bd68
+    kind: web_page
+    scope: measure_types
+  - id: par_anatomy_of_a_bill
+    title: The Anatomy of a Bill
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/overview-of-the-legislative-process/types-of-measures-bills-resolutions-messages/anatomy-of-a-bill/
+    local_path: raw/lrb_hawaii_gov_par_overview-of-the-legislative-process_types-of-measures-bills-r_1.md
+    sha256: 1b864994a5eb7030900913a5d76f4541417a1f5a2683e2fb7c45726ebf050e26
+    kind: web_page
+    scope: bill_structure
+  - id: par_resolutions
+    title: What Is a Resolution?
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/overview-of-the-legislative-process/types-of-measures-bills-resolutions-messages/resolutions
+    local_path: raw/lrb_hawaii_gov_par_overview-of-the-legislative-process_types-of-measures-bills-r_2.md
+    sha256: 134c8c89a507c034ea81e991e1f12cf452eabf0cd5a8d65a416f0a714256534c
+    kind: web_page
+    scope: resolution_process
+  - id: par_resolution_faqs
+    title: Resolutions FAQs
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/overview-of-the-legislative-process/types-of-measures-bills-resolutions-messages/resolution-faqs
+    local_path: raw/lrb_hawaii_gov_par_overview-of-the-legislative-process_types-of-measures-bills-r_3.md
+    sha256: 61fb5ac0bdb01e6d7329290c18a5b4ad9ccaeeb7ce8aa835ad754b13f22ee7fb
+    kind: web_page
+    scope: resolution_process
+  - id: par_budget_process
+    title: The Budget Process
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/overview-of-the-legislative-process/the-budget-process
+    local_path: raw/lrb_hawaii_gov_par_overview-of-the-legislative-process_the-budget-process.md
+    sha256: 4016afd5221a0c4f7534716313bdff0870c0f8706fec47cbc3a2d262f25cc2d4
+    kind: web_page
+    scope: budget_process
+  - id: par_conference_and_governor
+    title: Conference Committees and Governor's Deadlines
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/overview-of-the-legislative-process/conference-committees-and-governors-deadlines
+    local_path: raw/lrb_hawaii_gov_par_overview-of-the-legislative-process_conference-committees-and.md
+    sha256: 9e7acfe4d8742c5523941db9203d3a9ef6af5bb721c83946440e8cc3c3c1b23b
+    kind: web_page
+    scope: conference_and_governor
+    session_year: 2026
+  - id: par_advise_and_consent
+    title: Advise and Consent
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/overview-of-the-legislative-process/advise-consent/
+    local_path: raw/lrb_hawaii_gov_par_overview-of-the-legislative-process_advise-consent.md
+    sha256: d504cab9ae07c68dc12c8993c2bf33e5a004e860adca2ab4966c750cfed0e0c7
+    kind: web_page
+    scope: senate_confirmations
+  - id: par_advocates_guide_part_two_2026
+    title: "Advocate's Guide Part Two: Actions You Can Take to Get Involved (2026)"
+    publisher: Hawaiʻi Legislative Reference Bureau — Public Access Room
+    url: https://lrb.hawaii.gov/par/wp-content/uploads/sites/2/2026/01/Advocates-Guide-Part-2-Actions-A.pdf
+    local_path: raw/lrb_hawaii_gov_par_wp-content_uploads_sites_2_2026_01_Advocates-Guide-Part-2-Act.pdf
+    sha256: 8d3e5c78d173934b5a7fd1085fcc6684270e80c890838dbdcdf1d93980993eb0
+    kind: pdf
+    scope: public_participation
+    session_year: 2026

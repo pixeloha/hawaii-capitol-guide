@@ -1,0 +1,57 @@
+schema_version: 1
+jurisdiction: hawaii_state
+terms:
+  - id: legislative_measure
+    label: Legislative measure
+    definition: A numbered item considered by the Hawaiʻi Legislature; measure type determines the applicable path.
+  - id: bill
+    label: Bill
+    definition: A measure that may change State law and follows the bill-to-law lifecycle when enacted.
+  - id: resolution
+    label: Resolution
+    definition: A chamber or concurrent expression of will, intent, or direction; it is not a bill-to-Act lifecycle.
+  - id: originating_chamber
+    label: Originating chamber
+    definition: The House or Senate in which a bill receives its HB or SB number and First Reading.
+  - id: referral
+    label: Referral
+    definition: Assignment of a measure to a committee; not evidence of a hearing, report, passage, or outcome.
+  - id: hearing_notice
+    label: Hearing notice
+    definition: Official scheduling evidence for a hearing; not evidence that the hearing occurred or that a committee acted.
+  - id: committee_report
+    label: Committee report
+    definition: Filed record accompanying committee passage and possible amendments.
+  - id: chamber_reading
+    label: Chamber reading
+    definition: A required floor vote in a chamber under the bill lifecycle.
+  - id: crossover
+    label: Crossover
+    definition: A bill's movement to the other chamber after it clears the required originating or non-originating chamber path.
+  - id: conference_committee
+    label: Conference committee
+    definition: House and Senate conferees reconciling differing chamber versions.
+  - id: governor_action
+    label: Governor action
+    definition: Signature, veto, inaction with the constitutionally specified consequence, or subsequent override path.
+  - id: act
+    label: Act
+    definition: Enacted law assigned an Act number.
+  - id: effective_date
+    label: Effective date
+    definition: Date or condition stated in the enacted measure's effective-date provision; distinct from enactment.
+relations:
+  - referral -> committee
+  - hearing_notice -> schedules -> hearing
+  - committee_report -> documents -> committee_action
+  - chamber_reading -> advances -> bill
+  - crossover -> transfers -> bill
+  - conference_committee -> reconciles -> bill_versions
+  - governor_action -> determines -> enactment_outcome
+  - act -> has -> effective_date
+prohibited_inferences:
+  - annual_deadline_passed -> bill_outcome
+  - hearing_notice -> completed_hearing
+  - referral -> committee_passage
+  - calendar_date -> crossover
+  - calendar_date -> enrollment
